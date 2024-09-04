@@ -20,3 +20,10 @@ Create a .env file in the root directory and add the following:
 
 1.3 Running the Server
 
+To start the server, run:
+
+ ```bash
+ npm run start
+ ```
+
+The server will run on http://localhost:5000/.
