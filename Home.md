@@ -26,4 +26,4 @@ To start the server, run:
  npm run start
  ```
 
-The server will run on http://localhost:5000/.
+The server will run on [http://localhost:5000/](http://localhost:5000/).
